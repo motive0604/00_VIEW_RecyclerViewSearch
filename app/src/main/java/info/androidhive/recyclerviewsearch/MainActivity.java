@@ -5,13 +5,13 @@ import android.content.Context;
 import android.graphics.Color;
 import android.os.Build;
 import android.os.Bundle;
-import android.support.v7.app.AppCompatActivity;
-import android.support.v7.widget.DefaultItemAnimator;
-import android.support.v7.widget.DividerItemDecoration;
-import android.support.v7.widget.LinearLayoutManager;
-import android.support.v7.widget.RecyclerView;
-import android.support.v7.widget.SearchView;
-import android.support.v7.widget.Toolbar;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.widget.SearchView;
+import androidx.appcompat.widget.Toolbar;
+import androidx.recyclerview.widget.DefaultItemAnimator;
+import androidx.recyclerview.widget.DividerItemDecoration;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 import android.util.Log;
 import android.view.View;
 import android.view.Menu;
@@ -64,6 +64,14 @@ public class MainActivity extends AppCompatActivity implements ContactsAdapter.C
         recyclerView.setAdapter(mAdapter);
 
         fetchContacts();
+
+        findViewById(R.id.fab_element).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                ElementDialogFragment.newInstance()
+                        .show(getSupportFragmentManager(), "element_dialog");
+            }
+        });
     }
 
     /**
