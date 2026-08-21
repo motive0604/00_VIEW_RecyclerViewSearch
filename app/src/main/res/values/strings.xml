@@ -4,4 +4,21 @@
     <string name="toolbar_title">Contacts</string>
     <string name="action_search">Search</string>
     <string name="search_hint">Type name…</string>
+    <string name="element_title">Element</string>
+    <string name="element_open">Open Element</string>
+    <string name="display_name">Display Name</string>
+    <string name="level_concentrations">Level Concentrations</string>
+    <string name="level_display_names">Level Display Names</string>
+    <string name="level_display_colors">Level Display Colors</string>
+    <string name="viewpoint">Viewpoint</string>
+    <string name="display">Display</string>
+    <string name="elevation">Elevation</string>
+    <string name="azimuth">Azimuth</string>
+    <string name="roll">Roll</string>
+    <string name="calibration_points">CalibrationPoints</string>
+    <string name="calculate">Calculate</string>
+    <string name="ok">Ok</string>
+    <string name="cancel">Cancel</string>
+    <string name="display_viewpoint">Display viewpoint</string>
+    <string name="calculate_calibration_points">Calculate calibration points</string>
 </resources>
